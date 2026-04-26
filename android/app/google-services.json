@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070949420098",
+    "project_id": "localmarket-b6147",
+    "storage_bucket": "localmarket-b6147.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070949420098:android:af6144733ad8a308b771db",
+        "android_client_info": {
+          "package_name": "com.example.local_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWEfk2DhlzqaYeIJP5-WrCcSyGf5znzfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
