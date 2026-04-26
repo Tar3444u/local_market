@@ -35,7 +35,7 @@ class _MainPageState extends State<MainPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Welcome Page'), centerTitle: true),
+      appBar: AppBar(title: Text('The Main Page'), centerTitle: true),
       body: Obx(() {
         return Stack(
           children: [
